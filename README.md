@@ -1,3 +1,7 @@
+**I have created this crud application using 
+.NET CORE WEB API (Backend)
+ANGULAR 18 (FrontEnd)**
+
 **Grid View List**
 <img width="1913" height="846" alt="image" src="https://github.com/user-attachments/assets/0c4a7660-528e-45a0-98d2-16d29c42b632" />
 
